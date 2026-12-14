@@ -22,7 +22,7 @@
   <g clip-path="url(#frame)">
     <rect width="1280" height="300" fill="url(#navy)"/>
     <ellipse cx="1105" cy="147" rx="372" ry="244" fill="url(#light)"/>
-    <g fill="none" stroke="url(#wave)" stroke-width="1.6">
+    <g transform="translate(166 0) scale(.875 1)" fill="none" stroke="url(#wave)" stroke-width="1.6">
     <path d="M660 333 C838 322 927 -107 1097 106 C1184 215 1247 235 1340 104" opacity="0.97"/>
     <path d="M660 335 C840 316 929 -99 1098 109 C1185 215 1248 231 1340 100" opacity="0.97"/>
     <path d="M660 337 C841 310 931 -90 1099 113 C1186 216 1248 227 1340 95" opacity="0.96"/>
