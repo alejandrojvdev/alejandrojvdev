@@ -16,8 +16,8 @@ Currently building **ADAMIS Finance**, bringing financial education into schools
 | Project | Overview |
 | --- | --- |
 | [ADAMIS Finance](https://adamis.es) | Financial education platform for schools. |
-| [Research Data Platform](https://github.com/alejandrojvdev/research-activity-data-platform) | Research data management, analytics and natural language queries powered by AI. |
-| [F1 Telemetry Simulator](https://github.com/alejandrojvdev/f1-telemetry-sim) | Real-time motorsport telemetry simulation and sensor monitoring. |
+| [Research Data Platform](https://github.com/alejandrojvdev/research-activity-data-platform) | Import research records from Excel, validate rows and explore data through a dashboard and an AI assistant. [Sample workbook](https://github.com/alejandrojvdev/research-activity-data-platform/blob/main/docs/research-demo.xlsx) |
+| [F1 Telemetry Simulator](https://github.com/alejandrojvdev/f1-telemetry-sim) | Simulate five sensors and follow speed, engine RPM, brake temperature and tyre pressure in real time. [View a sample run](https://github.com/alejandrojvdev/f1-telemetry-sim/blob/main/docs/telemetry.svg) |
 
 ## Technical expertise
 
