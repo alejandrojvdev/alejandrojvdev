@@ -1,4 +1,7 @@
-![Alejandro Jiménez Valero — Software, Data & AI Engineer · Co-Founder at ADAMIS Finance](./assets/header.svg)
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg">
+  <img src="./assets/header.svg" width="100%" alt="Alejandro Jiménez Valero — Software, Data &amp; AI Engineer · Co-Founder at ADAMIS Finance">
+</picture>
 
 Madrid, Spain · [LinkedIn](https://www.linkedin.com/in/alejandro-jimenez-valero/) · [ADAMIS Finance](https://adamis.es)
 
