@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="name role">
+  <title id="name">Alejandro Jiménez Valero</title>
+  <desc id="role">Software, Data &amp; AI Engineer · Co-Founder at ADAMIS Finance</desc>
+  <defs>
+    <linearGradient id="navy" x2="1" y2=".3">
+      <stop stop-color="#081222"/>
+      <stop offset=".62" stop-color="#0b1c38"/>
+      <stop offset="1" stop-color="#0a214a"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#1358c9" stop-opacity=".54"/>
+      <stop offset="1" stop-color="#1347aa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="728" y1="0" x2="1310" y2="0">
+      <stop stop-color="#266bff" stop-opacity="0"/>
+      <stop offset=".34" stop-color="#327bff"/>
+      <stop offset=".66" stop-color="#81daff"/>
+      <stop offset="1" stop-color="#3976ff"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="720" height="300" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="300" fill="url(#navy)"/>
+    <ellipse cx="668" cy="196" rx="250" ry="244" fill="url(#light)"/>
+    <g transform="translate(197 104) scale(.44 .72)" fill="none" stroke="url(#wave)" stroke-width="1.6">
+    <path d="M660 333 C838 322 927 -107 1097 106 C1184 215 1247 235 1340 104" opacity="0.97"/>
+    <path d="M660 335 C840 316 929 -99 1098 109 C1185 215 1248 231 1340 100" opacity="0.97"/>
+    <path d="M660 337 C841 310 931 -90 1099 113 C1186 216 1248 227 1340 95" opacity="0.96"/>
+    <path d="M660 339 C843 304 933 -82 1101 116 C1187 216 1249 222 1340 91" opacity="0.94"/>
+    <path d="M660 341 C844 298 935 -73 1102 120 C1188 217 1250 218 1340 86" opacity="0.92"/>
+    <path d="M660 343 C846 292 937 -65 1103 123 C1189 217 1250 214 1340 82" opacity="0.90"/>
+    <path d="M660 345 C847 286 938 -56 1104 126 C1190 218 1251 210 1340 77" opacity="0.87"/>
+    <path d="M660 347 C849 280 940 -48 1105 130 C1191 218 1251 206 1340 73" opacity="0.84"/>
+    <path d="M660 349 C850 275 942 -39 1107 133 C1193 219 1252 202 1340 68" opacity="0.80"/>
+    <path d="M660 351 C852 269 944 -31 1108 137 C1194 219 1253 197 1340 64" opacity="0.76"/>
+    <path d="M660 353 C853 263 946 -22 1109 140 C1195 220 1253 193 1340 60" opacity="0.72"/>
+    <path d="M660 355 C855 257 948 -14 1110 143 C1196 220 1254 189 1340 55" opacity="0.68"/>
+    <path d="M660 357 C856 251 950 -5 1112 147 C1197 221 1255 185 1340 51" opacity="0.64"/>
+    <path d="M660 359 C858 245 952 3 1113 150 C1198 221 1255 181 1340 46" opacity="0.60"/>
+    <path d="M660 361 C859 239 954 12 1114 154 C1199 222 1256 176 1340 42" opacity="0.56"/>
+    <path d="M660 363 C861 233 956 20 1115 157 C1200 222 1256 172 1340 37" opacity="0.53"/>
+    <path d="M660 365 C863 227 958 29 1116 160 C1201 223 1257 168 1340 33" opacity="0.50"/>
+    <path d="M660 367 C864 221 959 37 1118 164 C1202 223 1258 164 1340 28" opacity="0.47"/>
+    <path d="M660 369 C866 215 961 46 1119 167 C1203 224 1258 160 1340 24" opacity="0.45"/>
+    <path d="M660 371 C867 209 963 54 1120 171 C1204 224 1259 155 1340 20" opacity="0.43"/>
+    <path d="M660 373 C869 203 965 63 1121 174 C1205 225 1260 151 1340 15" opacity="0.42"/>
+    <path d="M660 375 C870 197 967 71 1122 177 C1206 225 1260 147 1340 11" opacity="0.41"/>
+    <path d="M660 376 C872 192 969 80 1124 181 C1208 226 1261 143 1340 6" opacity="0.41"/>
+    <path d="M660 378 C873 186 971 88 1125 184 C1209 226 1261 139 1340 2" opacity="0.42"/>
+    <path d="M660 380 C875 180 973 97 1126 187 C1210 227 1262 135 1340 -3" opacity="0.43"/>
+    <path d="M660 382 C876 174 975 105 1127 191 C1211 227 1263 130 1340 -7" opacity="0.45"/>
+    <path d="M660 384 C878 168 977 114 1128 194 C1212 228 1263 126 1340 -11" opacity="0.47"/>
+    <path d="M660 386 C879 162 978 122 1130 198 C1213 228 1264 122 1340 -16" opacity="0.50"/>
+    <path d="M660 388 C881 156 980 131 1131 201 C1214 229 1265 118 1340 -20" opacity="0.53"/>
+    <path d="M660 390 C883 150 982 139 1132 204 C1215 229 1265 114 1340 -25" opacity="0.56"/>
+    <path d="M660 392 C884 144 984 148 1133 208 C1216 230 1266 109 1340 -29" opacity="0.60"/>
+    <path d="M660 394 C886 138 986 156 1134 211 C1217 230 1266 105 1340 -34" opacity="0.64"/>
+    <path d="M660 396 C887 132 988 165 1136 215 C1218 231 1267 101 1340 -38" opacity="0.68"/>
+    <path d="M660 398 C889 126 990 173 1137 218 C1219 231 1268 97 1340 -43" opacity="0.72"/>
+    <path d="M660 400 C890 120 992 182 1138 221 C1220 232 1268 93 1340 -47" opacity="0.76"/>
+    <path d="M660 402 C892 114 994 190 1139 225 C1221 232 1269 88 1340 -51" opacity="0.80"/>
+    <path d="M660 404 C893 109 996 199 1141 228 C1223 233 1270 84 1340 -56" opacity="0.84"/>
+    <path d="M660 406 C895 103 998 207 1142 232 C1224 233 1270 80 1340 -60" opacity="0.87"/>
+    <path d="M660 408 C896 97 999 216 1143 235 C1225 234 1271 76 1340 -65" opacity="0.90"/>
+    <path d="M660 410 C898 91 1001 224 1144 238 C1226 234 1271 72 1340 -69" opacity="0.92"/>
+    <path d="M660 412 C899 85 1003 233 1145 242 C1227 235 1272 68 1340 -74" opacity="0.94"/>
+    <path d="M660 414 C901 79 1005 241 1147 245 C1228 235 1273 63 1340 -78" opacity="0.96"/>
+    <path d="M660 416 C902 73 1007 250 1148 249 C1229 236 1273 59 1340 -83" opacity="0.97"/>
+    <path d="M660 418 C904 67 1009 258 1149 252 C1230 236 1274 55 1340 -87" opacity="0.97"/>
+    </g>
+    <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <text x="35" y="102" font-size="51" font-weight="700" letter-spacing="-2.1" fill="#ffffff">Alejandro Jiménez Valero</text>
+      <text x="38" y="173" font-size="32" fill="#b9d8ff">Software, Data &amp; AI Engineer</text>
+      <text x="38" y="220" font-size="32" fill="#b9d8ff">Co-Founder at ADAMIS Finance</text>
+    </g>
+  </g>
+</svg>
